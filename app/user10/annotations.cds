@@ -1,0 +1,49 @@
+using User10info as service from '../../srv/service';
+annotate service.Address with @(
+    UI.FieldGroup #GeneratedGroup : {
+        $Type : 'UI.FieldGroupType',
+        Data : [
+            {
+                $Type : 'UI.DataField',
+                Label : 'id',
+                Value : id,
+            },
+            {
+                $Type : 'UI.DataField',
+                Label : 'street',
+                Value : street,
+            },
+            {
+                $Type : 'UI.DataField',
+                Label : 'city',
+                Value : city,
+            },
+        ],
+    },
+    UI.Facets : [
+        {
+            $Type : 'UI.ReferenceFacet',
+            ID : 'GeneratedFacet1',
+            Label : 'General Information',
+            Target : '@UI.FieldGroup#GeneratedGroup',
+        },
+    ],
+    UI.LineItem : [
+        {
+            $Type : 'UI.DataField',
+            Label : 'id',
+            Value : id,
+        },
+        {
+            $Type : 'UI.DataField',
+            Label : 'street',
+            Value : street,
+        },
+        {
+            $Type : 'UI.DataField',
+            Label : 'city',
+            Value : city,
+        },
+    ],
+);
+
