@@ -5,17 +5,17 @@ annotate service.Address with @(
         Data : [
             {
                 $Type : 'UI.DataField',
-                Label : 'id',
+                Label : 'User ID',
                 Value : id,
             },
             {
                 $Type : 'UI.DataField',
-                Label : 'street',
+                Label : 'Street',
                 Value : street,
             },
             {
                 $Type : 'UI.DataField',
-                Label : 'city',
+                Label : 'City',
                 Value : city,
             },
         ],
